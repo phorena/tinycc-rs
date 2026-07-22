@@ -1,0 +1,16 @@
+[package]
+name = "tinycc-rs"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+description = "Incremental safe-Rust migration frontend for TinyCC"
+
+[lib]
+name = "tinycc"
+path = "src/lib.rs"
+
+[[bin]]
+name = "tinycc-rs"
+path = "src/main.rs"
+

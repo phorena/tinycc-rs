@@ -1,0 +1,17 @@
+[workspace]
+members = ["crates/tcc-coverage", "crates/tinycc"]
+resolver = "3"
+
+[workspace.package]
+edition = "2024"
+license = "LGPL-2.0-or-later"
+rust-version = "1.85"
+
+[profile.production]
+inherits = "release"
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+panic = "abort"
+strip = "symbols"
+incremental = false
